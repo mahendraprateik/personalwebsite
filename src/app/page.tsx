@@ -45,7 +45,7 @@ export default function AboutPage() {
           <em style={{ color: "#7a7670" }}>Systems thinker.</em>
         </h1>
         <p className="text-sm" style={{ color: "#7a7670", fontFamily: "'DM Mono', monospace" }}>
-          8 years · Meta · Pipelines, metrics &amp; AI
+          8 years · Meta · Data Engineering, Analytics &amp; AI
         </p>
       </section>
 
