@@ -52,7 +52,7 @@ export default function AboutPage() {
       {/* Bio */}
       <section className="mb-10 sm:mb-16 space-y-4">
         <p style={{ color: "#1a1816" }}>
-          Data &amp; Analytics Engineer with 8+ years building production-grade pipelines, scalable
+          Data &amp; Analytics Engineer with 6+ years building production-grade pipelines, scalable
           data models, and executive analytics infrastructure at Meta. An AI-first engineer, I&apos;ve
           delivered $14M in OPEX savings, pioneered cost measurement frameworks adopted org-wide, and
           engineered LLM-based automation that reduced audit turnaround by 70%.
